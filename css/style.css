@@ -659,3 +659,242 @@ nav a:hover::after {
         font-size: 21px;
     }
 }
+
+
+/* =================================
+   RESPONSIVIDADE MOBILE - IMPULSIONA
+================================= */
+
+/* BOTÃO DO MENU */
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: #23d47f;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+/* TABLETS E CELULARES */
+@media (max-width: 768px) {
+
+    header {
+        height: 75px;
+        padding: 0 5%;
+        gap: 10px;
+    }
+
+    .menu-icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 36px;
+        min-height: 40px;
+        order: 3;
+    }
+
+    header nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        padding: 20px;
+        background: rgba(8, 12, 35, 0.98);
+        backdrop-filter: blur(18px);
+        border-bottom: 1px solid rgba(35, 212, 127, 0.2);
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+    }
+
+    #menu-toggle:checked ~ nav {
+        display: flex;
+    }
+
+    header nav a {
+        font-size: 14px;
+        padding: 5px;
+    }
+
+    .header-buttons {
+        gap: 10px;
+        margin-left: auto;
+    }
+
+    .btn-login {
+        font-size: 11px;
+    }
+
+    .btn-register {
+        padding: 9px 10px;
+        font-size: 9px;
+    }
+
+    /* CONTEÚDO PRINCIPAL */
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 115px 6% 65px;
+        gap: 40px;
+    }
+
+    .hero-left {
+        width: 100%;
+        max-width: 600px;
+        margin: auto;
+    }
+
+    .hero-tag {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-left h1 {
+        font-size: clamp(32px, 8vw, 48px);
+        letter-spacing: -1px;
+    }
+
+    .hero-left > p {
+        margin: auto;
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-stats {
+        justify-content: center;
+        gap: 22px;
+    }
+
+    .hero-right {
+        width: 100%;
+        max-width: 450px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-card {
+        width: 100%;
+        margin-left: 0 !important;
+        text-align: left;
+    }
+
+    /* DICAS */
+    .dicas-section {
+        padding: 75px 5%;
+    }
+
+    .dicas-container {
+        width: 100%;
+    }
+
+    .dicas-header {
+        margin-bottom: 30px;
+    }
+
+    .dicas-search {
+        width: 100%;
+        padding: 0 14px;
+    }
+
+    .categorias {
+        justify-content: center;
+    }
+
+    .categoria-btn {
+        min-height: 40px;
+    }
+
+    .dicas-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .dica-card {
+        width: 100%;
+        min-height: auto;
+        padding: 23px;
+    }
+}
+
+/* CELULARES PEQUENOS */
+@media (max-width: 420px) {
+
+    header {
+        padding: 0 4%;
+        gap: 6px;
+    }
+
+    .logo {
+        font-size: 15px;
+        gap: 6px;
+    }
+
+    .logo i {
+        font-size: 19px;
+    }
+
+    .header-buttons {
+        gap: 7px;
+    }
+
+    .btn-login {
+        font-size: 10px;
+    }
+
+    .btn-register {
+        padding: 8px;
+        font-size: 8px;
+    }
+
+    .menu-icon {
+        font-size: 21px;
+        min-width: 30px;
+    }
+
+    .hero {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .hero-stats {
+        gap: 15px;
+    }
+
+    .hero-stats h3 {
+        font-size: 20px;
+    }
+
+    .hero-stats span {
+        font-size: 9px;
+    }
+
+    .dicas-header h2 {
+        font-size: 27px;
+    }
+
+    .dica-card h3 {
+        font-size: 15px;
+    }
+}
+
+/* EVITAR ELEMENTOS ESTOURANDO A TELA */
+img, video, iframe {
+    max-width: 100%;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
