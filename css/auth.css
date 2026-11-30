@@ -310,3 +310,105 @@ input[type="checkbox"] {
         font-size: 9px;
     }
 }
+
+
+/* =================================
+   LOGIN E CADASTRO - MOBILE
+================================= */
+
+@media (max-width: 500px) {
+
+    body {
+        min-height: 100vh;
+        padding: 85px 15px 30px;
+        align-items: flex-start;
+    }
+
+    .auth-container {
+        width: 100%;
+        max-width: 420px;
+        margin: 15px auto;
+    }
+
+    .auth-card {
+        width: 100%;
+        padding: 25px 18px;
+        border-radius: 16px;
+    }
+
+    .auth-brand {
+        font-size: 20px;
+        margin-bottom: 20px;
+    }
+
+    .auth-heading {
+        margin-bottom: 25px;
+    }
+
+    .auth-heading h1 {
+        font-size: 25px;
+    }
+
+    .auth-heading p {
+        font-size: 12px;
+    }
+
+    .form-group label {
+        font-size: 12px;
+    }
+
+    .input-box {
+        width: 100%;
+        height: 52px;
+    }
+
+    .input-box input {
+        font-size: 16px;
+    }
+
+    .auth-button {
+        min-height: 50px;
+        font-size: 13px;
+    }
+
+    .form-options {
+        flex-wrap: wrap;
+        font-size: 10px;
+    }
+
+    .remember,
+    .terms {
+        font-size: 11px;
+    }
+
+    .auth-switch {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    .auth-footer {
+        font-size: 10px;
+    }
+
+    .back-home {
+        left: 15px;
+        top: 25px;
+    }
+}
+
+/* CELULARES MUITO PEQUENOS */
+@media (max-width: 360px) {
+
+    .auth-card {
+        padding: 22px 14px;
+    }
+
+    .auth-heading h1 {
+        font-size: 22px;
+    }
+
+    .auth-brand {
+        font-size: 18px;
+    }
+}
+
