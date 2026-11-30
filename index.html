@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impulsiona Jovens</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Impulsiona <strong>Jovens</strong></span>
+        </div>
+
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#cursos">Cursos</a>
+            <a href="#vagas">Vagas</a>
+            <a href="#dicas">Dicas</a>
+            <a href="#depoimentos">Depoimentos</a>
+        </nav>
+
+        <div class="header-buttons">
+            <a href="login.html" class="btn-login">Entrar</a>
+            <a href="cadastro.html" class="btn-register">Cadastre-se Grátis</a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="sobre">
+        <div class="background-glow"></div>
+
+        <div class="hero-left">
+            <span class="hero-tag">
+                <i class="fa-solid fa-star"></i>
+                Plataforma #1 para jovens profissionais
+            </span>
+
+            <h1>
+                Impulsione sua carreira
+                <span>antes dos 25.</span>
+            </h1>
+
+            <p>
+                Descubra cursos, oportunidades e dicas para começar
+                sua jornada profissional com o pé direito.
+                Seu futuro começa aqui!
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#vagas" class="btn-primary">Explorar vagas <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#cursos" class="btn-secondary">Ver cursos</a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>??K+</h3>
+                    <span>Jovens conectados</span>
+                </div>
+
+                <div>
+                    <h3>???+</h3>
+                    <span>Vagas disponíveis</span>
+                </div>
+
+                <div>
+                    <h3>??%</h3>
+                    <span>Empregabilidade</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-right">
+            <div class="hero-card card-one">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <h3>Aprenda novas habilidades</h3>
+                <p>Prepare-se para o mercado de trabalho.</p>
+            </div>
+
+            <div class="hero-card card-two">
+                <i class="fa-solid fa-briefcase"></i>
+                <h3>Encontre oportunidades</h3>
+                <p>Seu primeiro emprego pode estar aqui.</p>
+            </div>
+
+            <div class="hero-card card-three">
+                <i class="fa-solid fa-chart-line"></i>
+                <h3>Construa seu futuro</h3>
+                <p>Desenvolva sua carreira desde cedo.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DICAS -->
+    <section class="dicas-section" id="dicas">
+
+        <div class="dicas-glow"></div>
+
+        <div class="dicas-container">
+
+            <div class="dicas-header">
+                <span class="section-tag">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    CONHECIMENTO QUE TRANSFORMA
+                </span>
+
+                <h2>Prepare-se para o <span>próximo passo.</span></h2>
+
+                <p>
+                    Dicas práticas para ajudar você a conquistar sua primeira
+                    oportunidade e crescer profissionalmente.
+                </p>
+            </div>
+
+            <!-- PESQUISA -->
+            <div class="dicas-search">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input
+                    type="text"
+                    id="buscarDica"
+                    placeholder="Pesquisar dicas, carreira, entrevistas..."
+                >
+            </div>
+
+            <!-- FILTROS -->
+            <div class="categorias">
+                <button class="categoria-btn active" data-category="todos">Todas</button>
+                <button class="categoria-btn" data-category="curriculo">Currículo</button>
+                <button class="categoria-btn" data-category="entrevista">Entrevistas</button>
+                <button class="categoria-btn" data-category="emprego">Primeiro emprego</button>
+                <button class="categoria-btn" data-category="carreira">Carreira</button>
+            </div>
+
+            <!-- CARDS -->
+            <div class="dicas-grid">
+
+                <article class="dica-card" data-category="curriculo">
+                    <div class="dica-icon"><i class="fa-solid fa-file-lines"></i></div>
+                    <span class="dica-categoria">CURRÍCULO</span>
+                    <h3>Como montar seu primeiro currículo sem experiência?</h3>
+                    <p class="dica-resumo">Descubra como destacar suas habilidades mesmo sem nunca ter trabalhado.</p>
+
+                    <div class="dica-conteudo">
+                        <p>Não ter experiência profissional não significa que você não tenha nada para apresentar. Seu currículo também pode destacar sua formação, cursos, projetos acadêmicos, trabalhos voluntários e habilidades pessoais.</p>
+                        <p>Organize suas informações de maneira simples, coloque seus dados de contato, objetivo profissional, escolaridade e conhecimentos. Evite informações desnecessárias e revise a escrita antes de enviar.</p>
+                        <p>Uma boa apresentação pode fazer diferença na busca pela primeira oportunidade.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+                <article class="dica-card" data-category="entrevista">
+                    <div class="dica-icon"><i class="fa-solid fa-comments"></i></div>
+                    <span class="dica-categoria">ENTREVISTAS</span>
+                    <h3>Como se sair bem em uma entrevista de emprego?</h3>
+                    <p class="dica-resumo">Conheça algumas atitudes que podem aumentar sua confiança durante uma entrevista.</p>
+
+                    <div class="dica-conteudo">
+                        <p>Antes da entrevista, procure conhecer a empresa e entender a vaga para a qual está se candidatando. Isso demonstra interesse e preparação.</p>
+                        <p>Durante a conversa, responda com sinceridade, fale sobre suas habilidades e demonstre vontade de aprender. Não precisa decorar respostas prontas: o mais importante é conseguir se comunicar com clareza.</p>
+                        <p>Lembre-se de que uma entrevista também é uma oportunidade para conhecer melhor a empresa.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+                <article class="dica-card" data-category="emprego">
+                    <div class="dica-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <span class="dica-categoria">PRIMEIRO EMPREGO</span>
+                    <h3>Como conseguir sua primeira oportunidade profissional?</h3>
+                    <p class="dica-resumo">Saiba onde procurar vagas e como começar sua trajetória no mercado de trabalho.</p>
+
+                    <div class="dica-conteudo">
+                        <p>Começar pode parecer difícil, mas existem oportunidades voltadas justamente para quem ainda não possui experiência.</p>
+                        <p>Pesquise vagas de Jovem Aprendiz, estágio e programas de entrada. Mantenha seu currículo atualizado e acompanhe plataformas de recrutamento.</p>
+                        <p>Também vale conversar com pessoas da sua rede de contatos e ficar atento às oportunidades divulgadas por empresas e instituições de ensino.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+                <article class="dica-card" data-category="carreira">
+                    <div class="dica-icon"><i class="fa-brands fa-linkedin"></i></div>
+                    <span class="dica-categoria">CARREIRA</span>
+                    <h3>Como utilizar o LinkedIn para encontrar oportunidades?</h3>
+                    <p class="dica-resumo">Aprenda a construir um perfil profissional e chamar a atenção dos recrutadores.</p>
+
+                    <div class="dica-conteudo">
+                        <p>O LinkedIn é uma ferramenta importante para conhecer empresas, acompanhar profissionais e encontrar vagas.</p>
+                        <p>Comece adicionando uma foto adequada, escrevendo um título profissional e preenchendo suas informações de formação e habilidades.</p>
+                        <p>Conecte-se com colegas, professores e profissionais da sua área. Compartilhar projetos e certificados também pode ajudar a mostrar seus conhecimentos.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+                <article class="dica-card" data-category="carreira">
+                    <div class="dica-icon"><i class="fa-solid fa-brain"></i></div>
+                    <span class="dica-categoria">DESENVOLVIMENTO</span>
+                    <h3>Quais habilidades podem fazer você se destacar?</h3>
+                    <p class="dica-resumo">Entenda por que desenvolver habilidades técnicas e comportamentais é importante.</p>
+
+                    <div class="dica-conteudo">
+                        <p>O mercado de trabalho valoriza tanto os conhecimentos técnicos quanto a maneira como você trabalha em equipe.</p>
+                        <p>Comunicação, organização, responsabilidade, criatividade e capacidade de resolver problemas são habilidades úteis em diferentes profissões.</p>
+                        <p>Além disso, procure aprender ferramentas e conhecimentos relacionados à área que deseja seguir. Pequenos avanços constantes fazem diferença.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+                <article class="dica-card" data-category="emprego">
+                    <div class="dica-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                    <span class="dica-categoria">JOVEM APRENDIZ</span>
+                    <h3>Como aproveitar ao máximo uma vaga de Jovem Aprendiz?</h3>
+                    <p class="dica-resumo">Veja como transformar sua primeira experiência em um passo importante para o futuro.</p>
+
+                    <div class="dica-conteudo">
+                        <p>O programa Jovem Aprendiz é uma oportunidade para aprender na prática como funciona o ambiente profissional.</p>
+                        <p>Procure participar das atividades, tire dúvidas, mantenha uma boa comunicação com seus colegas e desenvolva responsabilidade com horários e tarefas.</p>
+                        <p>Aproveite também a formação teórica para adquirir conhecimentos que poderão ajudar em futuras oportunidades.</p>
+                    </div>
+
+                    <button class="ler-mais">Leia mais <i class="fa-solid fa-arrow-right"></i></button>
+                </article>
+
+            </div>
+
+            <p class="dicas-vazio" id="dicasVazio">
+                Nenhuma dica encontrada. Tente outra pesquisa!
+            </p>
+
+        </div>
+    </section>
+
+    <script src="dicas.js"></script>
+</body>
+</html>
