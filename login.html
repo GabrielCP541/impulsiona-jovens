@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar | Impulsiona Jovens</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="back-home">
+        <i class="fa-solid fa-arrow-left"></i> Voltar ao início
+    </a>
+
+    <main class="auth-container">
+
+        <div class="auth-brand">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Impulsiona <strong>Jovens</strong></span>
+        </div>
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <span class="auth-tag">BEM-VINDO DE VOLTA</span>
+                <h1>Que bom ter você <span>por aqui!</span></h1>
+                <p>Entre na sua conta e continue impulsionando seu futuro.</p>
+            </div>
+
+            <form id="loginForm">
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <div class="input-box">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="senha" placeholder="Digite sua senha" required>
+                        <button type="button" class="toggle-password" data-target="senha">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-options">
+                    <label class="remember">
+                        <input type="checkbox" id="lembrar">
+                        <span>Manter conectado</span>
+                    </label>
+
+                    <a href="#" id="forgotPassword">Esqueceu a senha?</a>
+                </div>
+
+                <button type="submit" class="auth-button">
+                    Entrar na minha conta
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="auth-message" id="loginMessage"></p>
+
+            </form>
+
+            <div class="auth-divider">
+                <span>OU</span>
+            </div>
+
+            <p class="auth-switch">
+                Ainda não tem uma conta?
+                <a href="cadastro.html">Cadastre-se grátis</a>
+            </p>
+
+        </div>
+
+        <p class="auth-footer">
+            © 2026 Impulsiona Jovens. Todos os direitos reservados.
+        </p>
+
+    </main>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
