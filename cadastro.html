@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro | Impulsiona Jovens</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="css/auth.css">
+</head>
+
+<body>
+
+    <a href="index.html" class="back-home">
+        <i class="fa-solid fa-arrow-left"></i> Voltar ao início
+    </a>
+
+    <main class="auth-container">
+
+        <div class="auth-brand">
+            <i class="fa-solid fa-rocket"></i>
+            <span>Impulsiona <strong>Jovens</strong></span>
+        </div>
+
+        <div class="auth-card">
+
+            <div class="auth-heading">
+                <span class="auth-tag">SEU FUTURO COMEÇA AQUI</span>
+                <h1>Crie sua <span>conta!</span></h1>
+                <p>Junte-se à nossa comunidade e dê o primeiro passo na sua carreira.</p>
+            </div>
+
+            <form id="registerForm">
+
+                <div class="form-group">
+                    <label for="nome">Nome completo</label>
+                    <div class="input-box">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text" id="nome" placeholder="Digite seu nome completo" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">E-mail</label>
+                    <div class="input-box">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email" id="email" placeholder="seuemail@exemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefone">Telefone</label>
+                    <div class="input-box">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel" id="telefone" placeholder="(11) 99999-9999">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="senha" placeholder="Crie uma senha" required minlength="8">
+                        <button type="button" class="toggle-password" data-target="senha">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmarSenha">Confirmar senha</label>
+                    <div class="input-box">
+                        <i class="fa-solid fa-lock"></i>
+                        <input type="password" id="confirmarSenha" placeholder="Digite sua senha novamente" required>
+                        <button type="button" class="toggle-password" data-target="confirmarSenha">
+                            <i class="fa-regular fa-eye"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <label class="terms">
+                    <input type="checkbox" id="termos" required>
+                    <span>Li e concordo com os termos de uso e a política de privacidade.</span>
+                </label>
+
+                <button type="submit" class="auth-button">
+                    Criar minha conta
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="auth-message" id="registerMessage"></p>
+
+            </form>
+
+            <div class="auth-divider">
+                <span>OU</span>
+            </div>
+
+            <p class="auth-switch">
+                Já possui uma conta?
+                <a href="login.html">Entrar</a>
+            </p>
+
+        </div>
+
+        <p class="auth-footer">
+            © 2026 Impulsiona Jovens. Todos os direitos reservados.
+        </p>
+
+    </main>
+
+    <script src="auth.js"></script>
+</body>
+</html>
